@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-03",
+  "status": "passed",
+  "backend": {
+    "tests": 44,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "uiScenarios": 15,
+  "ollamaVersion": "0.40.19",
+  "model": "qwen2.5:3b",
+  "alias": "guildaquest-mestre",
+  "gpu": "RTX 3050 Laptop 4 GB",
+  "liveGeneration": {
+    "openingMs": 99473,
+    "continuationMs": 8104,
+    "persistedMessages": 3
+  },
+  "database": "PostgreSQL de testes isolado; banco do usuario preservado",
+  "provider": "Ollama via API compativel e LangChain4j 1.4.0",
+  "startup": {
+    "status": "passed",
+    "date": "2026-12-03",
+    "checks": [
+      "Ollama estava desligado antes da execucao",
+      "SecurityApplication iniciou o servico local automaticamente",
+      "Modelo guildaquest-mestre preparado a partir de Qwen ja instalado",
+      "Status autenticado da API confirmou mestre disponivel"
+    ],
+    "apiStatus": {
+      "disponivel": true,
+      "mensagem": "O mestre local está pronto para narrar sua aventura.",
+      "limiteAcao": 1000,
+      "limiteTurnos": 20
+    }
+  }
+}

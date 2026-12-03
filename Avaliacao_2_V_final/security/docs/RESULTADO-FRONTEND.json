@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "browser": "156.0.8078.80",
+  "scenarios": [
+    "Credenciais invÃ¡lidas mantÃªm o login com mensagem",
+    "Login de administrador na aplicaÃ§Ã£o real",
+    "CRUD de itens por administrador",
+    "CRUD de missoes por administrador",
+    "CRUD de conquistas por administrador",
+    "Cadastro e login de jogador pela interface",
+    "Criar, consultar e editar perfil prÃ³prio",
+    "Criar, consultar e editar personagem",
+    "Jogador consulta catÃ¡logo sem controles de administrador",
+    "InventÃ¡rio: adicionar, alterar quantidade/capacidade e remover",
+    "Iniciar e concluir missÃ£o entrega 150 XP uma Ãºnica vez e nÃ­vel 2",
+    "Atualizar pÃ¡gina restaura a sessÃ£o da aba",
+    "Painel responsivo em 390 px sem rolagem horizontal",
+    "Administrador concede e revoga conquista",
+    "Conflito de exclusÃ£o com vÃ­nculo Ã© exibido na tela",
+    "Jogador consulta conquista recebida",
+    "Textos de usuÃ¡rio sÃ£o exibidos sem interpretar HTML",
+    "Excluir personagem temporÃ¡rio",
+    "Excluir perfil remove personagens associados",
+    "Token invÃ¡lido limpa a sessÃ£o e retorna ao login",
+    "Login responsivo em celular",
+    "Nenhum erro JavaScript no navegador"
+  ],
+  "javascriptErrors": [],
+  "environment": {
+    "database": "PostgreSQL 17 temporário, separado do banco do projeto",
+    "java": "21",
+    "application": "Spring Boot, API real e interface no mesmo servidor",
+    "date": "2026-11-04"
+  }
+}

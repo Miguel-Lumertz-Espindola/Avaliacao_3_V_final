@@ -1,0 +1,42 @@
+[
+  {
+    "name": "com.example.security.GameApiIntegrationTests",
+    "tests": "19",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0",
+    "time": "17.585"
+  },
+  {
+    "name": "com.example.security.LangChainMestreRpgTests",
+    "tests": "5",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0",
+    "time": "1.93"
+  },
+  {
+    "name": "com.example.security.LegacyMigrationTests",
+    "tests": "1",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0",
+    "time": "1.774"
+  },
+  {
+    "name": "com.example.security.MestreRpgIntegrationTests",
+    "tests": "8",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0",
+    "time": "4.851"
+  },
+  {
+    "name": "com.example.security.SecurityApplicationTests",
+    "tests": "1",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0",
+    "time": "0.012"
+  }
+]

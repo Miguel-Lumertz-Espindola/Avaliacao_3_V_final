@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-03",
+  "backendTests": 34,
+  "browserScenarios": 14,
+  "openAiLiveCall": false,
+  "providerTest": "Cliente LangChain4j real contra servidor HTTP local simulado",
+  "result": "passed"
+}

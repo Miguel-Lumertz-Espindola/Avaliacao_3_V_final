@@ -1,0 +1,39 @@
+.mestre-panel { border-color: #d7dfc9; margin-bottom: 28px; }
+.mestre-heading { background: #f0f3e8; }
+.mestre-heading .eyebrow { font-size: .58rem; margin-bottom: 10px; }
+.mestre-heading h2 { font-size: 1.2rem; display: flex; align-items: center; gap: 9px; }
+.mestre-symbol { font-size: 2.8rem; color: #86935e; line-height: 1; }
+.mestre-feedback { font-size: .77rem; margin-bottom: 18px; }
+.mestre-feedback.mestre-error { color: #9f3838; padding: 12px; background: #fff0ed; border-radius: 8px; }
+.mestre-controls { display: flex; gap: 12px; align-items: end; flex-wrap: wrap; }
+.mestre-controls label { margin: 0; flex: 1; min-width: 200px; }
+.mestre-controls .button { min-height: 45px; }
+.mestre-theme { margin-top: 18px; font-size: .77rem; }
+.mestre-theme summary { color: var(--green); cursor: pointer; padding: 4px 0; }
+.mestre-theme input { max-width: 720px; }
+.mestre-restart { margin: 18px 0 0; }
+.mestre-restart p { margin-bottom: 12px; }
+.mestre-conversation { margin: 22px 0 18px; max-height: 460px; overflow-y: auto; overscroll-behavior: contain; scroll-padding: 12px; padding-right: 7px; display: grid; gap: 14px; }
+.mestre-message { padding: 18px 21px; border-radius: 12px; max-width: 91%; border: 1px solid var(--line); }
+.mestre-message strong { font-size: .69rem; letter-spacing: .02em; }
+.mestre-message p { font-size: .85rem; line-height: 1.85; white-space: pre-wrap; overflow-wrap: anywhere; margin: 12px 0 0; }
+.mestre-message.from-master { background: #f6f7ef; border-top-left-radius: 2px; }
+.mestre-message.from-master strong { color: var(--green); }
+.mestre-message.from-player { margin-left: auto; background: #e7eee4; border-color: #dae5d5; border-top-right-radius: 2px; }
+.mestre-empty { text-align: center; padding: 28px 20px; border: 1px dashed #dce3d2; border-radius: 10px; color: var(--muted); }
+.mestre-empty > span { font-size: 2.5rem; color: #8d9a72; }
+.mestre-empty h3 { font-size: .98rem; color: var(--ink); margin: 12px 0; }
+.mestre-empty p { font-size: .78rem; max-width: 500px; margin: 0 auto 12px; }
+#mestre-action-form label { margin-bottom: 0; }
+#mestre-action-form textarea { min-height: 96px; }
+.mestre-composer-footer { display: flex; align-items: center; justify-content: space-between; gap: 14px; margin-top: 12px; }
+.mestre-composer-footer small { font-size: .67rem; }
+.mestre-footnote { font-size: .65rem; margin: 18px 0 0; }
+@media (max-width:760px) {
+  .mestre-controls label { flex-basis: 100%; }
+  .mestre-controls .button { flex: 1; font-size: .72rem; }
+  .mestre-message { max-width: 100%; padding: 14px; }
+  .mestre-message p { font-size: .81rem; }
+  .mestre-conversation { max-height: 390px; padding-right: 3px; }
+  .mestre-composer-footer { align-items: stretch; flex-direction: column; gap: 10px; }
+}

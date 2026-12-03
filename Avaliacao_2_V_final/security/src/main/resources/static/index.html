@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183f36">
+  <meta name="description" content="GuildaQuest: gerencie personagens, inventários, missões e conquistas.">
+  <title>GuildaQuest · Sua próxima jornada</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/app.css">
+  <link rel="stylesheet" href="/assets/mestre.css">
+  <script type="module" src="/assets/app.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#workspace">Pular para o conteúdo</a>
+<section id="auth-screen" class="auth-layout" aria-label="Acesso ao GuildaQuest">
+  <aside class="auth-story">
+    <a class="brand brand-light" href="/" aria-label="GuildaQuest, início"><img src="/favicon.svg" alt="" width="42" height="42"><span>GuildaQuest<small>SEU UNIVERSO, SUA JORNADA</small></span></a>
+    <div class="story-copy"><span class="eyebrow">O PRÓXIMO CAPÍTULO É SEU</span><h1>Toda grande jornada<br>começa com um<br> <em>personagem.</em></h1><p>Monte seu inventário, explore novas missões e transforme cada conquista em uma história.</p>
+      <div class="story-tags"><span>Personagens</span><span>Missões</span><span>Conquistas</span></div></div>
+    <div class="story-footer"><span class="compass" aria-hidden="true">✧</span> Um lugar para organizar suas aventuras.</div>
+  </aside>
+  <main class="auth-main">
+    <div class="auth-card">
+      <span class="eyebrow">BEM-VINDO À GUILDA</span><h2 id="auth-title">Sua aventura continua aqui.</h2><p id="auth-description" class="muted">Entre na sua conta para acessar seus personagens.</p>
+      <div class="auth-tabs" role="group" aria-label="Tipo de acesso"><button type="button" id="login-tab" class="active" aria-pressed="true">Entrar</button><button type="button" id="register-tab" aria-pressed="false">Criar conta</button></div>
+      <form id="auth-form">
+        <label id="name-label" hidden>Seu nome<input name="name" autocomplete="name" maxlength="150" disabled></label>
+        <label>E-mail<input name="email" type="email" autocomplete="username" placeholder="voce@exemplo.com" maxlength="250" required></label>
+        <label>Senha<span class="password-wrap"><input name="password" type="password" autocomplete="current-password" placeholder="Sua senha" maxlength="72" required><button id="show-password" type="button" aria-label="Mostrar senha" aria-pressed="false">Mostrar</button></span></label>
+        <p id="password-help" class="field-help" hidden>Use pelo menos 8 caracteres. A senha aceita até 72 bytes.</p>
+        <div id="auth-message" class="form-message" role="alert" hidden></div>
+        <button class="button primary wide" id="auth-submit" type="submit">Entrar na guilda <span aria-hidden="true">→</span></button>
+      </form>
+      <p class="auth-footnote">Cada jornada começa com um perfil de jogador.<br>Depois de entrar, crie o seu no painel.</p>
+    </div>
+    <footer class="auth-footer">GuildaQuest <span>Personagens. Histórias. Conquistas.</span></footer>
+  </main>
+</section>
+<div id="app-shell" class="app-shell" hidden>
+  <aside class="sidebar">
+    <a class="brand" href="#painel"><img src="/favicon.svg" alt="" width="38" height="38"><span>GuildaQuest<small>O SEU CENTRO DE AVENTURAS</small></span></a>
+    <p class="nav-label">EXPLORAR</p><nav id="navigation" aria-label="Navegação principal"></nav>
+    <div class="sidebar-bottom"><a href="/swagger-ui/index.html" target="_blank" rel="noopener">Documentação da API <span aria-hidden="true">↗</span></a><div class="account"><span id="account-avatar" class="avatar"></span><div><strong id="account-name"></strong><small id="account-role"></small></div><button id="logout" type="button" title="Sair da conta" aria-label="Sair da conta">Sair</button></div></div>
+  </aside>
+  <div class="app-body"><header class="topbar"><span>Seu espaço de aventuras</span><span class="connection"><i aria-hidden="true"></i>GuildaQuest</span></header><main id="workspace" tabindex="-1" aria-live="polite"></main><footer class="app-footer">Cada conquista conta uma história. <span>GuildaQuest</span></footer></div>
+</div>
+<dialog id="editor" aria-labelledby="editor-title"><form id="editor-form"><div class="dialog-heading"><div><span class="eyebrow">GUILDAQUEST</span><h2 id="editor-title"></h2></div><button type="button" class="icon-button" data-close aria-label="Fechar janela">×</button></div><p id="editor-note" class="muted"></p><div id="editor-fields"></div><div id="editor-error" class="form-message" role="alert" hidden></div><div class="dialog-actions"><button type="button" class="button secondary" data-close>Cancelar</button><button id="editor-save" type="submit" class="button primary">Salvar</button></div></form></dialog>
+<dialog id="confirmation" aria-labelledby="confirm-title"><div class="dialog-heading"><h2 id="confirm-title"></h2><button type="button" class="icon-button" data-close aria-label="Fechar janela">×</button></div><p id="confirm-description" class="muted"></p><div id="confirm-error" class="form-message" role="alert" hidden></div><div class="dialog-actions"><button type="button" class="button secondary" data-close>Cancelar</button><button id="confirm-accept" type="button" class="button danger">Confirmar</button></div></dialog>
+<div id="notifications" class="notifications" aria-live="polite" aria-atomic="false"></div>
+<noscript>Ative o JavaScript no navegador para usar o GuildaQuest.</noscript>
+</body>
+</html>
